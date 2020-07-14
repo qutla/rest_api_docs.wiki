@@ -1,1 +1,3 @@
-<img src="https://user-images.githubusercontent.com/67799611/87470346-4c097800-c625-11ea-8b0b-c3870a148b15.png" alt="drawing" width="300"/>
+<p align="center">
+    <img alt="Qutla logo" src="https://user-images.githubusercontent.com/67799611/87471841-ac011e00-c627-11ea-8625-c88da348f219.png">
+</p>
