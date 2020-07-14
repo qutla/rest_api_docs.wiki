@@ -1,1 +1,1 @@
-Welcome to the jsSDK wiki!
+![Qutla logo](https://user-images.githubusercontent.com/67799611/87470346-4c097800-c625-11ea-8b0b-c3870a148b15.png =100x)
