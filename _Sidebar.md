@@ -13,6 +13,21 @@
 > [Get User Accounts](file.md)<br/>
 
 > Open Endpoints (with auth)<br/>
-
+>
+> [Get Account](file.md)<br/>
+> [List Orders](file.md)<br/>
+> [Get Order](file.md)<br/>
+> [List Trades](file.md)<br/>
+> [Get Trade](file.md)<br/>
+> [List Balances](file.md)<br/>
+> [Get Balance](file.md)<br/>
+> [List Deposits](file.md)<br/>
+> [Get Deposit](file.md)<br/>
+> [Get Deposit Address](file.md)<br/>
+> [List Withdrawals](file.md)<br/>
+> [Get Withdrawal](file.md)<br/>
+> [List Transfers](file.md)<br/>
+> [Get Transfer](file.md)<br/>
+> [List History](file.md)<br/>
 
 > Private Endpoints<br/>
