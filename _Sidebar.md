@@ -12,7 +12,8 @@
 > [Get User](file.md)<br/>
 > [Get User Accounts](file.md)<br/>
 
-> Open Endpoints (with auth)<br/>
+> Open Endpoints<br/>
+> (Authentication Optional)<br/>
 >
 > [Get Account](file.md)<br/>
 > [List Orders](file.md)<br/>
@@ -31,3 +32,4 @@
 > [List History](file.md)<br/>
 
 > Private Endpoints<br/>
+> (Authentication Required)<br/>
