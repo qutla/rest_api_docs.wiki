@@ -34,3 +34,8 @@
 
 > Private Endpoints<br/>
 > (Authentication Required)<br/>
+>
+> [Create New Order](file.md)<br/>
+> [Cancel Existing Order](file.md)<br/>
+> [Transfer Balance Between Accounts](file.md)<br/>
+> [Create Withdrawal](file.md)<br/>
