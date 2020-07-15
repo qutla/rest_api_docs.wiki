@@ -5,7 +5,7 @@
     <b>Eliminating Information Asymmetry in Markets</b>
 </p>
 
->[API Reference](https://github.com/qutla/restApi/wiki)<br/>
+>[API Overview](https://github.com/qutla/restApi/wiki)<br/>
 >
 >[Definitions](https://github.com/qutla/restApi/wiki#definitions)<br/>
 >[Relationship Diagram](https://github.com/qutla/restApi/wiki#relationship-diagram)<br/>
