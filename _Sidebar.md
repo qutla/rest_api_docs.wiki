@@ -7,9 +7,10 @@
 [API Reference](https://github.com/qutla/restApi/wiki)
 
 > Open Endpoints<br/>
->> [Get Inventory](file.md)<br/>
->> [Get User](file.md)<br/>
->> [Get User Accounts](file.md)<br/>
+>
+> [Get Inventory](file.md)<br/>
+> [Get User](file.md)<br/>
+> [Get User Accounts](file.md)<br/>
 
 > Open Endpoints (with auth)<br/>
 
