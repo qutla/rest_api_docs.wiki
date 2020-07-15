@@ -11,7 +11,7 @@
 >> [Get User](file.md)<br/>
 >> [Get User Accounts](file.md)<br/>
 
-> Open Endpoints (Auth Optional)<br/>
+> Open Endpoints (with auth)<br/>
 
 
-> Private Endpoints (Auth Required)<br/>
+> Private Endpoints<br/>
