@@ -29,7 +29,65 @@
 
 These are endpoints that provide public data.
 
-* [Login](login.md) : `POST /api/login/`
+* [Description](file.md) : `GET /api/1/inventory`
+* [Description](file.md) : `GET /api/1/supportCaseTypes`
+* [Description](file.md) : `GET /api/1/account/{accountId}`
+* [Description](file.md) : `GET /api/1/deposit/{depositId}`
+* [Description](file.md) : `GET /api/1/order/{orderId}`
+* [Description](file.md) : `GET /api/1/user/{userId}`
+* [Description](file.md) : `GET /api/1/withdrawal/{withdrawalId}`
+* [Description](file.md) : `GET /api/1/account/{accountId}/balances`
+* [Description](file.md) : `GET /api/1/account/{accountId}/orders`
+* [Description](file.md) : `GET /api/1/order/{orderId}/trades`
+* [Description](file.md) : `GET /api/1/user/{userId}/accounts`
+* [Description](file.md) : `GET /api/1/account/{accountId}/balance/{currency}`
+* [Description](file.md) : `GET /api/1/account/{accountId}/transfer/{transferId}`
+* [Description](file.md) : `GET /api/1/order/{orderId}/trade/{tradeId}`
+* [Description](file.md) : `GET /api/1/private/account/{accountId}/apiKey`
+* [Description](file.md) : `GET /api/1/private/account/{accountId}/readApiKeyRules`
+* [Description](file.md) : `GET /api/1/private/user/{userId}/read2faRules`
+* [Description](file.md) : `GET /api/1/private/user/{userId}/support`
+* [Description](file.md) : `GET /api/1/account/{accountId}/balance/{currency}/deposits`
+* [Description](file.md) : `GET /api/1/account/{accountId}/balance/{currency}/withdrawals`
+* [Description](file.md) : `GET /api/1/account/{accountId}/balance/{currency}/transfers`
+* [Description](file.md) : `GET /api/1/account/{accountId}/balance/{currency}/history`
+* [Description](file.md) : `GET /api/1/private/user/{userId}/support/{supportCaseId}`
+* [Description](file.md) : `GET /api/1/private/account/{accountId}/balance/{currency}/getDepositAddress`
+* [Description](file.md) : `POST /api/1/user/checkResetPasswordToken`
+* [Description](file.md) : `POST /api/1/user/login`
+* [Description](file.md) : `POST /api/1/user/register`
+* [Description](file.md) : `POST /api/1/user/resetPassword`
+* [Description](file.md) : `POST /api/1/user/resetPasswordRequest`
+* [Description](file.md) : `POST /api/1/private/user/logout`
+* [Description](file.md) : `POST /api/1/private/account/{accountId}/updateApiKeyRules`
+* [Description](file.md) : `POST /api/1/private/account/{accountId}/generateApiKey`
+* [Description](file.md) : `POST /api/1/private/account/{accountId}/changePublicAccountName`
+* [Description](file.md) : `POST /api/1/private/account/{accountId}/changePrivateAccountName`
+* [Description](file.md) : `POST /api/1/private/account/{accountId}/deleteApiKey`
+* [Description](file.md) : `POST /api/1/private/user/{userId}/level2Verification`
+* [Description](file.md) : `POST /api/1/private/user/{userId}/level1Verification`
+* [Description](file.md) : `POST /api/1/private/user/{userId}/disable2fa`
+* [Description](file.md) : `POST /api/1/private/user/{userId}/generate2fa`
+* [Description](file.md) : `POST /api/1/private/user/{userId}/updateDisplayName`
+* [Description](file.md) : `POST /api/1/private/user/{userId}/editBanner`
+* [Description](file.md) : `POST /api/1/private/user/{userId}/editAvatar`
+* [Description](file.md) : `POST /api/1/private/user/{userId}/updateBio`
+* [Description](file.md) : `POST /api/1/private/user/{userId}/updatePassword`
+* [Description](file.md) : `POST /api/1/private/user/{userId}/activate2fa`
+* [Description](file.md) : `POST /api/1/private/user/{userId}/update2faRules`
+* [Description](file.md) : `POST /api/1/private/user/{userId}/updateLevel1Verification`
+* [Description](file.md) : `POST /api/1/private/account/{accountId}/orders/add`
+* [Description](file.md) : `POST /api/1/private/user/{userId}/support/create`
+* [Description](file.md) : `POST /api/1/private/user/{userId}/account/create`
+* [Description](file.md) : `POST /api/1/private/account/{accountId}/balance/{currency}/requestTransfer`
+* [Description](file.md) : `POST /api/1/private/account/{accountId}/withdrawal/{withdrawalId}/confirmWith
+drawal`
+* [Description](file.md) : `POST /api/1/private/account/{accountId}/orders/{orderId}/cancel`
+* [Description](file.md) : `POST /api/1/private/account/{accountId}/balance/{currency}/requestCryptoWithd
+rawal`
+* [Description](file.md) : `POST /api/1/private/account/{accountId}/withdrawal/{withdrawalId}/cancel`
+* [Description](file.md) : `POST /api/1/private/user/{userId}/support/{supportCaseId}/update`
+
 
 ## Open Endpoints where Authentication is Optional
 
