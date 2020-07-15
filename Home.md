@@ -6,7 +6,7 @@
 * **Base Currency** / `baseCurrency`: The asset being sold or bought in a **market**.
 * **Quote Currency** / `quoteCurrency`: The asset used to set the price of the **base currency**.
 * **Order** / `orderId`: A request to buy or sell an asset.
-* **Gloss**: An optional comment that can be submitted with an order, it's intended to be publicly viewable.
+* **Gloss**: An optional comment that can be submitted with an **order**, it's intended to be publicly viewable.
 * **Trade** / `tradeId`: The resulting exchange of an asset between two **orders** that are a match for each other, it will always be related to two **orders**. An **order** however, can have any number of trades (including zero).
 * **Balance** / `currency`: The amount of currency that a specific **account** holds, an example value for `currency` would be "_btc_".
 * **Deposit** / `depositId`: A deposit of an asset from outside the exchange into an **account**.
@@ -31,29 +31,29 @@ The base URL for all requests should be [`https://qutla.com`](https://qutla.com)
 
 These are endpoints that provide public data.
 
-* [Description](file.md) : `GET /api/1/inventory`
-* [Description](file.md) : `GET /api/1/user/{userId}`
-* [Description](file.md) : `GET /api/1/user/{userId}/accounts`
+* [Get Inventory](file.md) : `GET /api/1/inventory`
+* [Get User](file.md) : `GET /api/1/user/{userId}`
+* [Get User Accounts](file.md) : `GET /api/1/user/{userId}/accounts`
 
 ## Open Endpoints where Authentication is Optional
 
 These are endpoints that provide public data. However, if authentication is provided, they will return additional data that is specific to the authenticated account. When authentication is provided, access is only allowed to data that belongs to the authenticated account.
 
-* [Description](file.md) : `GET /api/1/account/{accountId}`
-* [Description](file.md) : `GET /api/1/deposit/{depositId}`
-* [Description](file.md) : `GET /api/1/order/{orderId}`
-* [Description](file.md) : `GET /api/1/withdrawal/{withdrawalId}`
-* [Description](file.md) : `GET /api/1/account/{accountId}/balances`
-* [Description](file.md) : `GET /api/1/account/{accountId}/orders`
-* [Description](file.md) : `GET /api/1/order/{orderId}/trades`
-* [Description](file.md) : `GET /api/1/account/{accountId}/balance/{currency}`
-* [Description](file.md) : `GET /api/1/account/{accountId}/transfer/{transferId}`
-* [Description](file.md) : `GET /api/1/order/{orderId}/trade/{tradeId}`
-* [Description](file.md) : `GET /api/1/account/{accountId}/balance/{currency}/deposits`
-* [Description](file.md) : `GET /api/1/account/{accountId}/balance/{currency}/withdrawals`
-* [Description](file.md) : `GET /api/1/account/{accountId}/balance/{currency}/transfers`
-* [Description](file.md) : `GET /api/1/account/{accountId}/balance/{currency}/history`
-* [Description](file.md) : `GET /api/1/private/account/{accountId}/balance/{currency}/getDepositAddress`
+* [Get Account](file.md) : `GET /api/1/account/{accountId}`
+* [List Orders](file.md) : `GET /api/1/account/{accountId}/orders`
+* [Get Order](file.md) : `GET /api/1/order/{orderId}`
+* [List Trades](file.md) : `GET /api/1/order/{orderId}/trades`
+* [Get Trade](file.md) : `GET /api/1/order/{orderId}/trade/{tradeId}`
+* [List Balances](file.md) : `GET /api/1/account/{accountId}/balances`
+* [Get Balance](file.md) : `GET /api/1/account/{accountId}/balance/{currency}`
+* [List Deposits](file.md) : `GET /api/1/account/{accountId}/balance/{currency}/deposits`
+* [Get Deposit](file.md) : `GET /api/1/deposit/{depositId}`
+* [Get Deposit Address](file.md) : `GET /api/1/private/account/{accountId}/balance/{currency}/getDepositAddress`
+* [List Withdrawals](file.md) : `GET /api/1/account/{accountId}/balance/{currency}/withdrawals`
+* [Get Withdrawal](file.md) : `GET /api/1/withdrawal/{withdrawalId}`
+* [List Transfers](file.md) : `GET /api/1/account/{accountId}/balance/{currency}/transfers`
+* [Get Transfer](file.md) : `GET /api/1/account/{accountId}/transfer/{transferId}`
+* [List History](file.md) : `GET /api/1/account/{accountId}/balance/{currency}/history`
 
 ## Private Endpoints where Authentication is Required
 
@@ -66,14 +66,22 @@ These endpoints always require authentication.
 
 ## Authentication
 
-Endpoints for viewing and manipulating the Accounts that the Authenticated User
-has permissions to access.
+Hawk authentication descriptions
 
-* [Show Accessible Accounts](accounts/get.md) : `GET /api/accounts/`
-* [Create Account](accounts/post.md) : `POST /api/accounts/`
-* [Show An Account](accounts/pk/get.md) : `GET /api/accounts/:pk/`
-* [Update An Account](accounts/pk/put.md) : `PUT /api/accounts/:pk/`
-* [Delete An Account](accounts/pk/delete.md) : `DELETE /api/accounts/:pk/`
+```
+key = ...
+secret = ...
+
+Example Request
+```
+
+* Link to spec
+* Link to JS client
+* Link to Node client
+* Link to Python client
+* Link to Java client
+* Link to Objective C client
+* Link to Postman
 
 ## Error Responses
 
