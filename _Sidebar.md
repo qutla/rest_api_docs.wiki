@@ -5,11 +5,11 @@
     <b>Eliminating Information Asymmetry in Markets</b>
 </p>
 
-[API Reference](https://github.com/qutla/restApi/wiki)
-[Definitions](https://github.com/qutla/restApi/wiki#definitions)
-[Relationship Diagram](https://github.com/qutla/restApi/wiki#relationship-diagram)
-[Authentication](https://github.com/qutla/restApi/wiki#authentication)
-[Error Responses](https://github.com/qutla/restApi/wiki#error-responses)
+[API Reference](https://github.com/qutla/restApi/wiki)<br/>
+[Definitions](https://github.com/qutla/restApi/wiki#definitions)<br/>
+[Relationship Diagram](https://github.com/qutla/restApi/wiki#relationship-diagram)<br/>
+[Authentication](https://github.com/qutla/restApi/wiki#authentication)<br/>
+[Error Responses](https://github.com/qutla/restApi/wiki#error-responses)<br/>
 
 > Open Endpoints<br/>
 >
