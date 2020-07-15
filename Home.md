@@ -31,13 +31,13 @@ The base URL for all requests should be [`https://qutla.com`](https://qutla.com)
 
 These are endpoints that provide public data.
 
-#### User Data
+##### User Data
 
 * [Get Inventory](file.md) : `GET /api/1/inventory`
 * [Get User](file.md) : `GET /api/1/user/{userId}`
 * [Get User Accounts](file.md) : `GET /api/1/user/{userId}/accounts`
 
-#### Market Data
+##### Market Data
 
 * [Get Orderbook](file.md) : `GET /api/1/market/{marketName}/orderbook`
 * [Get Asks](file.md) : `GET /api/1/market/{marketName}/orderbook/asks`
