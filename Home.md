@@ -61,7 +61,7 @@ These endpoints always require authentication.
 
 * [Create New Order](file.md) : `POST /api/1/private/account/{accountId}/orders/add`
 * [Cancel Existing Order](file.md) : `POST /api/1/private/account/{accountId}/orders/{orderId}/cancel`
-* [Transfer Balance Between Accounts](file.md) : `POST /api/1/private/account/{accountId}/balance/{currency}/requestTransfer`
+* [Transfer Between Accounts](file.md) : `POST /api/1/private/account/{accountId}/balance/{currency}/requestTransfer`
 * [Create Withdrawal](file.md) : `POST /api/1/private/account/{accountId}/balance/{currency}/requestCryptoWithdrawal`
 
 ## Authentication
