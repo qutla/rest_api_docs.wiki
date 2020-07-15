@@ -6,6 +6,10 @@
 </p>
 
 [API Reference](https://github.com/qutla/restApi/wiki)
+[Definitions](https://github.com/qutla/restApi/wiki#definitions)
+[Relationship Diagram](https://github.com/qutla/restApi/wiki#relationship-diagram)
+[Authentication](https://github.com/qutla/restApi/wiki#authentication)
+[Error Responses](https://github.com/qutla/restApi/wiki#error-responses)
 
 > Open Endpoints<br/>
 >
