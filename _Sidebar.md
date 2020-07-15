@@ -17,14 +17,13 @@
 > [Get User](file.md)<br/>
 > [Get User Accounts](file.md)<br/>
 > [Get Inventory](file.md)<br/>
-* [Get Inventory](file.md)<br/>
-* [Get Orderbook](file.md)<br/>
-* [Get Asks](file.md)<br/>
-* [Get Bids](file.md)<br/>
-* [Get Trades](file.md)<br/>
-* [Get Glosses](file.md)<br/>
-* [Get Candlestick Data](file.md)<br/>
-* [Get Depth Data](file.md)<br/>
+> [Get Orderbook](file.md)<br/>
+> [Get Asks](file.md)<br/>
+> [Get Bids](file.md)<br/>
+> [Get Trades](file.md)<br/>
+> [Get Glosses](file.md)<br/>
+> [Get Candlestick Data](file.md)<br/>
+> [Get Depth Data](file.md)<br/>
 
 > Open Endpoints<br/>
 > (Authentication Optional)<br/>
