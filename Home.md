@@ -49,7 +49,18 @@ These are endpoints that provide public data.
 
 ## Open Endpoints where Authentication is Optional
 
-These are endpoints that provide public data. However, if authentication is provided, they will return additional data that is specific to the authenticated account. When authentication is provided, access is only allowed to data that belongs to the authenticated account.
+These are endpoints that provide public data.
+
+However, if authentication is provided, they will return additional data that is specific to the authenticated account. When authentication is provided, access is only allowed to data that belongs to the authenticated account. The response will behave as follows:
+
+<br/>
+
+|  | **Authentication Included** | **Authentication Excluded** |
+|-|:-:|:-:|
+| **Requesting Self-account Data** | _Returns Public + Private Data_ | _Returns Public Data_ |
+| **Requesting Other-account Data** | _Not Allowed_ | _Returns Public Data_ |
+
+<br/>
 
 * [Get Account](file.md) : `GET /api/1/account/{accountId}`
 * [List Orders](file.md) : `GET /api/1/account/{accountId}/orders`
