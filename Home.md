@@ -31,9 +31,21 @@ The base URL for all requests should be [`https://qutla.com`](https://qutla.com)
 
 These are endpoints that provide public data.
 
+#### User Data
+
 * [Get Inventory](file.md) : `GET /api/1/inventory`
 * [Get User](file.md) : `GET /api/1/user/{userId}`
 * [Get User Accounts](file.md) : `GET /api/1/user/{userId}/accounts`
+
+#### Market Data
+
+* [Get Orderbook](file.md) : `GET /api/1/market/{marketName}/orderbook`
+* [Get Asks](file.md) : `GET /api/1/market/{marketName}/orderbook/asks`
+* [Get Bids](file.md) : `GET /api/1/market/{marketName}/orderbook/bids`
+* [Get Trades](file.md) : `GET /api/1/market/{marketName}/trades`
+* [Get Glosses](file.md) : `GET /api/1/market/{marketName}/glosses`
+* [Get Candlestick Data](file.md) : `GET /api/1/market/{marketName}/candlesticks/{interval}`
+* [Get Depth Data](file.md) : `GET /api/1/market/{marketName}/pricelevels/{step}`
 
 ## Open Endpoints where Authentication is Optional
 
