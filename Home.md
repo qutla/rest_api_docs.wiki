@@ -95,7 +95,7 @@ Authentication credentials consist of an `apiKey` and an `apiSecret`. Credential
 
 **Generating Credentials**
 
-1. Login to [https://qutla.com](https://qutla.com).
+1. Login to [qutla.com](https://qutla.com).
 2. Click on your DisplayName on the top-right corner, then click "MY ACCOUNTS".
 3. Click on the "ACCOUNT ID" of the **account** which you want to create credentials for.
 4. Under "API KEY" click "GENERATE", on the pop-up click "GENERATE" again.
