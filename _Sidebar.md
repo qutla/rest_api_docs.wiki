@@ -7,12 +7,11 @@
 
 >[API Overview](https://github.com/qutla/restApi/wiki)<br/>
 >
->[Definitions](https://github.com/qutla/restApi/wiki#definitions)<br/>
->[Relationship Diagram](https://github.com/qutla/restApi/wiki#relationship-diagram)<br/>
->[Authentication](https://github.com/qutla/restApi/wiki#authentication)<br/>
->[Error Responses](https://github.com/qutla/restApi/wiki#error-responses)<br/>
+>[Definitions](#definitions)<br/>
+>[Relationship Diagram](#relationship-diagram)<br/>
+>[Authentication](#authentication)<br/>
+>[Error Responses](#error-responses)<br/>
 
-> [HAWK Protocol](https://github.com/qutla/restApi/wiki/HAWK-Authentication-Protocol)
 > [HAWK Protocol](HAWK-Authentication-Protocol)
 
 > Open Endpoints<br/>
