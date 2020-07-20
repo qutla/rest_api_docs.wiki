@@ -12,7 +12,8 @@
 >[Authentication](https://github.com/qutla/restApi/wiki#authentication)<br/>
 >[Error Responses](https://github.com/qutla/restApi/wiki#error-responses)<br/>
 
-> [HAWK Protocol](https://github.com/qutla/restApi/wiki#authentication)
+> [HAWK Protocol](https://github.com/qutla/restApi/wiki/HAWK-Authentication-Protocol)
+> [HAWK Protocol](HAWK-Authentication-Protocol)
 
 > Open Endpoints<br/>
 >
