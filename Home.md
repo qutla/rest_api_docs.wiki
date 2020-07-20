@@ -36,7 +36,7 @@ These are endpoints that provide public data.
 **User Data**
 
 * [Get User](file.md) : `GET /api/1/user/{userId}`
-* [Get User Accounts](file.md) : `GET /api/1/user/{userId}/accounts`
+* [List Accounts](file.md) : `GET /api/1/user/{userId}/accounts`
 
 **Market Data**
 
