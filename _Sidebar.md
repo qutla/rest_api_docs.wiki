@@ -15,7 +15,7 @@
 > Open Endpoints<br/>
 >
 > [Get User](file.md)<br/>
-> [Get User Accounts](file.md)<br/>
+> [List Accounts](file.md)<br/>
 > [Get Inventory](file.md)<br/>
 > [Get Orderbook](file.md)<br/>
 > [Get Asks](file.md)<br/>
@@ -37,7 +37,6 @@
 > [Get Balance](file.md)<br/>
 > [List Deposits](file.md)<br/>
 > [Get Deposit](file.md)<br/>
-> [Get Deposit Address](file.md)<br/>
 > [List Withdrawals](file.md)<br/>
 > [Get Withdrawal](file.md)<br/>
 > [List Transfers](file.md)<br/>
