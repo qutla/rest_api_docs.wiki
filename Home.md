@@ -101,7 +101,7 @@ Authentication credentials consist of an `apiKey` and an `apiSecret`. Credential
 5. Copy the `apiKey` and `apiSecret` and save them in a safe location.
 6. After clicking "OK", click "EDIT" under "API KEY RULES" and select the permissions that you want to allow the credentials to perform.
 
-**WARNING** _Anyone with access to the credentials can preform authenticated requests on the account. In addition, granting a "WITHDRAWAL" permission will allow the credentials to make withdrawals without going through an email confirmation or 2-factor verification- regardless if they're enabled or not._
+**WARNING** _Anyone with access to the credentials can preform authenticated requests on the account. In addition, granting a "WITHDRAWAL" permission will allow the credentials to make withdrawals without going through an email confirmation or 2-factor verification - regardless if they're enabled or not._
 
 The requests are signed with the [HAWK Authentication Protocol](HAWK-Authentication-Protocol), it signs both the header & payload. It should be included in the header like the following example:
 
