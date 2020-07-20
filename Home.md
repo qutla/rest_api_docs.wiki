@@ -73,7 +73,6 @@ However, if authentication is provided, they will return additional data that is
 * [Get Balance](file.md) : `GET /api/1/account/{accountId}/balance/{currency}`
 * [List Deposits](file.md) : `GET /api/1/account/{accountId}/balance/{currency}/deposits`
 * [Get Deposit](file.md) : `GET /api/1/deposit/{depositId}`
-* [Get Deposit Address](file.md) : `GET /api/1/private/account/{accountId}/balance/{currency}/getDepositAddress`
 * [List Withdrawals](file.md) : `GET /api/1/account/{accountId}/balance/{currency}/withdrawals`
 * [Get Withdrawal](file.md) : `GET /api/1/withdrawal/{withdrawalId}`
 * [List Transfers](file.md) : `GET /api/1/account/{accountId}/balance/{currency}/transfers`
