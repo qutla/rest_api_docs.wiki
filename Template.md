@@ -31,12 +31,17 @@ subscription information.
 
 **Response body (exact | example):**
 
-```json
+```
 {
-    "id": 1234,
-    "first_name": "Joe",
-    "last_name": "Bloggs",
-    "email": "joe25@example.com"
+    "user": {
+        "id": ...,
+        "displayName": ...,
+        "bio": ... | null,
+        "createdAt": ...,
+        "accountsCount": ...,
+        "avatar_url": ... | null,
+        "banner_url": ... | null,
+    }
 }
 ```
 
