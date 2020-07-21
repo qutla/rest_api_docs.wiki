@@ -48,7 +48,7 @@ qutla.com
 
 ```
 
-Run this string through an HMAC-SHA256 function together with the `api_secret` to generate the `mac`. The result should be encoded in Base64. You should get this:
+Run this string through an HMAC-SHA256 function together with the `api_secret` to generate the `mac`. The result should be encoded in Base64. You should get:
 
 ```
 4S14i48K66Nai6mj5nfBuHrz3CwNy7cmfJk21Oq1y64=
