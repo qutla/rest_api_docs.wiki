@@ -104,13 +104,9 @@ Authentication credentials consist of an `apiKey` and an `apiSecret`. Credential
 
 The requests are signed with the [HAWK Authentication Protocol](HAWK-Authentication-Protocol), it signs both the header & payload. It should be included in the header like the following example:
 
-```
-POST /resource/1?b=1&a=2 HTTP/1.1
-Host: example.com:8000
-Authorization: Hawk id="dh37fgj492je", ts="1353832234", nonce="j4h3g2", hash="Yi9LfIIFRtBEPt74PVmbTF/xVAwPn7ub15ePICfgnuY=", ext="some-app-ext-data", mac="aSe1DERmZuRl3pI36/9BdZmnErTw3sNzOOAUlfeKjVw="
-
-...
-```
+GET /api/1/user/33/accounts HTTP/1.1
+Host: qutla.com:443
+Authorization: Hawk id="werxhqb98rpaxn39848xrunpaw3489ruxnpa98w4rxn", ts="1594864392", nonce="j4h3g2", mac="4S14i48K66Nai6mj5nfBuHrz3CwNy7cmfJk21Oq1y64="
 
 ## Error Responses
 
