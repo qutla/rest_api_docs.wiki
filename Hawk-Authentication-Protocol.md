@@ -130,4 +130,5 @@ Notice that the `hash` is now added to the header next to the `mac`. If there is
 * [JavaScript](https://hapi.dev/module/hawk)
 * [Python](https://pypi.org/project/requests-hawk)
 * [PHP](https://github.com/shawm11/hawk-auth-php)
+* [Go](https://github.com/hiyosi/hawk)
 * [Objective C](https://github.com/PolisPolitics/hawk-objc)
