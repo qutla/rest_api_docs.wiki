@@ -1,4 +1,4 @@
-The living spec [here](https://hapi.dev/module/hawk/api/?v=8.0.0#where-is-the-protocol-specification). You can also use clients that are already implemented [here](#implemented-hawk-authentication-clients). Hawk provides the following:
+The living spec is [here](https://hapi.dev/module/hawk/api/?v=8.0.0#where-is-the-protocol-specification). You can also use clients that are already implemented [here](#implemented-hawk-authentication-clients). Hawk provides the following:
 
 - `mac` A way to sign the request header.
 - `hash` A way to include the payload in the signature. (Optional)
