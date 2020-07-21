@@ -48,7 +48,7 @@ qutla.com
 
 ```
 
-Run this string through an HMAC-SHA256 function together with the `api_secret` to generate the `mac`. The result should be encoded in base64. You should get this:
+Run this string through an HMAC-SHA256 function together with the `api_secret` to generate the `mac`. The result should be encoded in Base64. You should get this:
 
 ```
 4S14i48K66Nai6mj5nfBuHrz3CwNy7cmfJk21Oq1y64=
@@ -82,7 +82,7 @@ application/json
 
 ```
 
-Run this string through a SHA256 function to generate the `hash`. The result should be encoded in base64. You should get this:
+Run this string through a SHA256 function to generate the `hash`. The result should be encoded in Base64. You should get this:
 
 ```
 PM5P2rOsQgPjg98lRHi+6gPscsKJ6FhJIvYqJwFUhMc=
@@ -123,7 +123,7 @@ Content-Type: application/json; charset=UTF-8
 }
 ```
 
-Notice that the `hash` is now added to the header next to the `mac`. If there is no payload, don't include the `hash` parameter, otherwise the server wll attempt to verify it, and the request will be rejected.
+Notice that the `hash` is now added to the header next to the `mac`. If there is no payload, don't include the `hash` parameter, otherwise the server will attempt to verify it, and the request will be rejected.
 
 **Implemented Hawk Authentication Clients**
 
