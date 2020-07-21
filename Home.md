@@ -1,5 +1,4 @@
-This is the REST API documentation for Qutla. A new type of cryptocurrency exchange, it eliminates information asymmetry in markets by providing all market data to all participants, the only exception is data that can personally identify a market participant outside of the trading platform. You can read more about it [here](https://medium.com/qutla), or go to [qutla.com](https://qutla.com).
-
+This is the REST API documentation for Qutla. A new type of cryptocurrency exchange, it eliminates information asymmetry in markets by providing maximum market data to all participants. You can read more about it [here](https://medium.com/qutla), or go to [qutla.com](https://qutla.com).
 #### Definitions
 
 * **User Profile** / `userId`: This is a top-level object.
