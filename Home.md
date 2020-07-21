@@ -102,7 +102,7 @@ Authentication credentials consist of an `apiKey` and an `apiSecret`. Credential
 
 **WARNING** _Anyone with access to the credentials can preform authenticated requests on the account. In addition, granting a "WITHDRAWAL" permission will allow the credentials to make withdrawals without going through an email confirmation or 2-factor verification - regardless if they're enabled or not._
 
-The requests are signed with the [HAWK Authentication Protocol](HAWK-Authentication-Protocol), it signs both the header & payload. It should be included in the header like the following example:
+The requests are signed with the [Hawk Authentication Protocol](HAWK-Authentication-Protocol), it signs both the header & payload. It should be included in the header like the following example:
 
 ```
 GET /api/1/user/33/accounts HTTP/1.1
