@@ -33,7 +33,7 @@ There can be extra headers (Cookie, Cache-Control, etc). They are allowed, but n
 - `hash`: The hash of the body, only included if there is a payload, else it will be empty "".
 - `ext`: Not used by Qutla, it will be empty "".
 
-Put the above parameters together in the order they are listed above, and add a newline character after each one, including the last parameter. You should get something that looks like this:
+Put the above parameters together in the order they are listed above, and add a newline character after each one, including the last parameter. You should get something that looks like:
 
 ```
 hawk.1.header
@@ -82,13 +82,13 @@ application/json
 
 ```
 
-Run this string through a SHA256 function to generate the `hash`. The result should be encoded in Base64. You should get this:
+Run this string through a SHA256 function to generate the `hash`. The result should be encoded in Base64. You should get:
 
 ```
 PM5P2rOsQgPjg98lRHi+6gPscsKJ6FhJIvYqJwFUhMc=
 ```
 
-Now the prepared string to generate the `mac` looks like this:
+Now the prepared string to generate the `mac` looks like:
 
 ```
 hawk.1.header
