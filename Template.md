@@ -9,6 +9,22 @@ subscription information.
 
 **Permissions required**: None | [API RULE](https://github.com/qutla/rest_api_docs/wiki#api_key_rules) - `WITHDRAWAL`
 
+**GET (URL) Parameters:**
+
+* **Required:** 
+    * `id` _integer_ | _string_ | _float_as_string_
+* **Optional:**
+    * `name` _alphanumeric_
+
+**POST Format:** JSON, UTF-8 encoded
+
+**POST Parameters:**
+
+* **Required:** 
+    * `id` _integer_ | _string_ | _float_as_string_
+* **Optional:**
+    * `name` _alphanumeric_
+
 ### Successful Response
 
 **HTTP Code**: `200 OK`
