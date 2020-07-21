@@ -98,6 +98,7 @@ Authentication credentials consist of an `apiKey` and an `apiSecret`. Credential
 3. Click on the "ACCOUNT ID" of the **account** which you want to create credentials for.
 4. Under "API KEY" click "GENERATE", on the pop-up click "GENERATE" again.
 5. Copy the `apiKey` and `apiSecret` and save them in a safe location.
+<a name="api_key_rules"></a>
 6. After clicking "OK", click "EDIT" under "API KEY RULES" and select the permissions that you want to allow the credentials to perform.
 
 **WARNING** _Anyone with access to the credentials can preform authenticated requests on the account. In addition, granting a "WITHDRAWAL" permission will allow the credentials to make withdrawals without going through an email confirmation or 2-factor verification - regardless if they're enabled or not._
