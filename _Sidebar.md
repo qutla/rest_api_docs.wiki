@@ -12,7 +12,7 @@
 >[Authentication](#authentication)<br/>
 >[Error Responses](#error-responses)<br/>
 
-> [HAWK Auth Protocol](HAWK-Authentication-Protocol)
+> [Hawk Auth Protocol](Hawk-Authentication-Protocol)
 
 > Open Endpoints<br/>
 >
