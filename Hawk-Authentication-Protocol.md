@@ -133,4 +133,5 @@ Here is the above example in [JSFiddle](https://jsfiddle.net/bdxr1m3j/1).
 * [Python](https://pypi.org/project/requests-hawk)
 * [PHP](https://github.com/shawm11/hawk-auth-php)
 * [Go](https://github.com/hiyosi/hawk)
+* [Rust](https://docs.rs/hawk)
 * [Objective C](https://github.com/PolisPolitics/hawk-objc)
