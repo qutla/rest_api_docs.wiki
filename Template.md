@@ -1,0 +1,29 @@
+Get the details of the currently Authenticated User along with basic
+subscription information.
+
+**URL**: `/api/1/`
+
+**Method**: `GET` | `POST`
+
+**Authentication required**: [Yes](https://github.com/qutla/rest_api_docs/wiki#authentication) | No | [Optional](https://github.com/qutla/rest_api_docs/wiki#open-endpoints-where-authentication-is-optional)
+
+**Permissions required**: None | [API RULE](https://github.com/qutla/rest_api_docs/wiki#api_key_rules) - `WITHDRAWAL`
+
+### Successful Response
+
+**HTTP Code**: `200 OK`
+
+**Response body (exact | example):**
+
+```json
+{
+    "id": 1234,
+    "first_name": "Joe",
+    "last_name": "Bloggs",
+    "email": "joe25@example.com"
+}
+```
+
+### Error Response
+
+Refer to the [error response](https://github.com/qutla/rest_api_docs/wiki#error-responses) section.
