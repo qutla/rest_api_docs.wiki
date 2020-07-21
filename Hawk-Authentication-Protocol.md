@@ -103,12 +103,18 @@ PM5P2rOsQgPjg98lRHi+6gPscsKJ6FhJIvYqJwFUhMc=
 
 ```
 
+The resulting `mac` is:
+
+```
+fNgq78W3QRQxmlvjvL8SBf7A/GC57s1D07EPgxbioh8=
+```
+
 And HTTP request will be:
 
 ```
 POST /api/1/private/account/33/balance/btc/requestTransfer HTTP/1.1
 Host: qutla.com:443
-Authorization: Hawk id="werxhqb98rpaxn39848xrunpaw3489ruxnpa98w4rxn", ts="1594864392", nonce="j4h3g2", hash="PM5P2rOsQgPjg98lRHi+6gPscsKJ6FhJIvYqJwFUhMc=", mac="4S14i48K66Nai6mj5nfBuHrz3CwNy7cmfJk21Oq1y64="
+Authorization: Hawk id="werxhqb98rpaxn39848xrunpaw3489ruxnpa98w4rxn", ts="1594864392", nonce="j4h3g2", hash="PM5P2rOsQgPjg98lRHi+6gPscsKJ6FhJIvYqJwFUhMc=", mac="fNgq78W3QRQxmlvjvL8SBf7A/GC57s1D07EPgxbioh8="
 Content-Type: application/json; charset=UTF-8
 
 {
@@ -117,7 +123,7 @@ Content-Type: application/json; charset=UTF-8
 }
 ```
 
-Notice that the `hash` is now added to the header next to the `mac`.
+Notice that the `hash` is now added to the header next to the `mac`. If there is no payload, don't include the `hash` parameter, otherwise the server wll attempt to verify it, and the request will be rejected.
 
 **Implemented Hawk Authentication Clients**
 
