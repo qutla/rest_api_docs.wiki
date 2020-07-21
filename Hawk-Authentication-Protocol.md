@@ -125,7 +125,7 @@ Content-Type: application/json; charset=utf-8
 
 Notice that the `hash` is now added to the header next to the `mac`. If there is no payload, don't include the `hash` parameter, otherwise the server will attempt to verify it, and the request will be rejected.
 
-Here is the above example in [JSFiddle](https://jsfiddle.net/5hu2y3rL).
+Here is the above example in [JSFiddle](https://jsfiddle.net/bdxr1m3j).
 
 **Implemented Hawk Authentication Clients**
 
