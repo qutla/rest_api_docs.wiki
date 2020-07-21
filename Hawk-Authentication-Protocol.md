@@ -1,4 +1,4 @@
-You can refer to the living spec [here](https://hapi.dev/module/hawk/api/?v=8.0.0#where-is-the-protocol-specification). Hawk provides the following:
+The living spec [here](https://hapi.dev/module/hawk/api/?v=8.0.0#where-is-the-protocol-specification). You can also use clients that are already implemented [here](#implemented-hawk-authentication-clients). Hawk provides the following:
 
 - `mac` A way to sign the request header.
 - `hash` A way to include the payload in the signature. (Optional)
@@ -127,7 +127,7 @@ Notice that the `hash` is now added to the header next to the `mac`. If there is
 
 Here is the above example in [JSFiddle](https://jsfiddle.net/bdxr1m3j/1).
 
-**Implemented Hawk Authentication Clients**
+# Implemented Hawk Authentication Clients
 
 * [JavaScript](https://hapi.dev/module/hawk)
 * [Python](https://pypi.org/project/requests-hawk)
