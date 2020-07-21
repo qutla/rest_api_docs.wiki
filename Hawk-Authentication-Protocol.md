@@ -115,7 +115,7 @@ And HTTP request will be:
 POST /api/1/private/account/33/balance/btc/requestTransfer HTTP/1.1
 Host: qutla.com:443
 Authorization: Hawk id="werxhqb98rpaxn39848xrunpaw3489ruxnpa98w4rxn", ts="1594864392", nonce="j4h3g2", hash="PM5P2rOsQgPjg98lRHi+6gPscsKJ6FhJIvYqJwFUhMc=", mac="fNgq78W3QRQxmlvjvL8SBf7A/GC57s1D07EPgxbioh8="
-Content-Type: application/json; charset=UTF-8
+Content-Type: application/json; charset=utf-8
 
 {
     "toAccountId": 34,
