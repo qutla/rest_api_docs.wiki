@@ -8,8 +8,8 @@ For Qutla, `mac` is required for all authenticated requests, `hash` is required 
 
 For the below examples, assume:
 
-`key_id` = dh37fgj492je<br/>
-`key_secret` = werxhqb98rpaxn39848xrunpaw3489ruxnpa98w4rxn<br/>
+`key_id` = werxhqb98rpaxn39848xrunpaw3489ruxnpa98w4rxn<br/>
+`key_secret` = dh37fgj492je<br/>
 
 **Making a request without a body (HTTP GET)**
 
@@ -125,7 +125,7 @@ Content-Type: application/json; charset=UTF-8
 
 Notice that the `hash` is now added to the header next to the `mac`. If there is no payload, don't include the `hash` parameter, otherwise the server will attempt to verify it, and the request will be rejected.
 
-Here is the above example in [JSFiddle](https://jsfiddle.net/7tjnk82z/4/).
+Here is the above example in [JSFiddle](https://jsfiddle.net/5hu2y3rL).
 
 **Implemented Hawk Authentication Clients**
 
