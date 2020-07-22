@@ -7,7 +7,7 @@
 
 >[API Overview](/qutla/rest_api_docs/wiki)<br/>
 >
->[Definitions](..#definitions)<br/>
+>[Definitions](/qutla/rest_api_docs/wiki#definitions)<br/>
 >[Relationship Diagram](/qutla/rest_api_docs/wiki#relationship-diagram)<br/>
 >[Authentication](/qutla/rest_api_docs/wiki#authentication)<br/>
 >[Error Responses](/qutla/rest_api_docs/wiki#error-responses)<br/>
