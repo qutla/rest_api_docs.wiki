@@ -18,14 +18,14 @@
 >
 > [Get User](Get-User)<br/>
 > [List Accounts](List-Accounts)<br/>
-> [Get Inventory](file.md)<br/>
-> [Get Orderbook](file.md)<br/>
-> [Get Asks](file.md)<br/>
-> [Get Bids](file.md)<br/>
-> [Get Trades](file.md)<br/>
-> [Get Glosses](file.md)<br/>
-> [Get Candlestick Data](file.md)<br/>
-> [Get Depth Data](file.md)<br/>
+> [Get Inventory](Get-Inventory)<br/>
+> [Get Orderbook](Get-Orderbook)<br/>
+> [Get Asks](Get-Asks)<br/>
+> [Get Bids](Get-Bids)<br/>
+> [Get Trades](Get-Trades)<br/>
+> [Get Glosses](Get-Glosses)<br/>
+> [Get Candlestick Data](Get-Candlestick-Data)<br/>
+> [Get Depth Data](Get-Depth-Data)<br/>
 
 > Open Endpoints<br/>
 > (Authentication Optional)<br/>
