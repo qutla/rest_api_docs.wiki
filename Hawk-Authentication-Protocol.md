@@ -33,7 +33,7 @@ There can be extra headers (Cookie, Cache-Control, etc). They are allowed, but n
 - `hash`: The hash of the body, only included if there is a payload, else it will be empty "".
 - `ext`: Not used by Qutla, it will be empty "".
 
-Put the above parameters together in the order they are listed above, and add a newline character after each one, including the last parameter. You should get something that looks like:
+Put the above parameters together in the order they are listed above, and add a newline ("\n") character after each one, including the last parameter. You should get something that looks like:
 
 ```
 hawk.1.header
@@ -70,7 +70,7 @@ If there is a body with the request, the `hash` needs to be computed using the f
 - `content_type`: MIME type that is sent in the request's header (without the charset).
 - `payload`: The raw (utf-8 encoded) content of the request's body, including any/all hidden characters.
 
-Put the above parameters together in the order they are listed above, and add a newline character after each one, including the last parameter. You should get something that looks like:
+Put the above parameters together in the order they are listed above, and add a newline ("\n") character after each one, including the last parameter. You should get something that looks like:
 
 ```
 hawk.1.payload
