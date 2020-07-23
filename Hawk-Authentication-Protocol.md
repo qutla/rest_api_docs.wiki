@@ -82,7 +82,7 @@ application/json
 
 ```
 
-**Note** _Newline characters in the `payload` part of `hash` input, need to match the ones in the actual body of the HTTP request, otherwise, the severer won't reproduce the same `hash` to authenticate the request. So make if authentication fails, one thing to check would be if the hidden characters in `payload` input of the `hash`, are identical to the ones in the body, i.e. "\n", "\n\r", "\r\n", tab vs spaces, etc._
+**Note** _Hidden characters in the `payload` part of `hash` input, need to match the ones in the actual body of the HTTP request, otherwise, the severer won't reproduce the same `hash` to authenticate the request. So if authentication fails, one thing to check would be if the hidden characters in `payload` input of the `hash`, are identical to the ones in the body, i.e. "\n", "\n\r", "\r\n", tab vs spaces, etc._
 
 Run this string through a SHA256 function to generate the `hash`. The result should be encoded in Base64. You should get:
 
