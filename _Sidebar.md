@@ -30,7 +30,7 @@
 > Open Endpoints<br/>
 > (Authentication Optional)<br/>
 >
-> [Get Account](file.md)<br/>
+> [Get Account](Get-Account)<br/>
 > [List Orders](file.md)<br/>
 > [Get Order](file.md)<br/>
 > [List Trades](file.md)<br/>
