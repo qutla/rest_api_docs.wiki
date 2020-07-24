@@ -59,7 +59,7 @@ However, if authentication is provided, they will return additional data that is
 |  | **Authentication Included** | **Authentication Excluded** |
 |-|:-:|:-:|
 | **Requesting Self-account Data** | _Returns Public + Private Data_ | _Returns Public Data_ |
-| **Requesting Other-account Data** | _Not Allowed_ | _Returns Public Data_ |
+| **Requesting Other-account Data** | _Returns Public Data_ | _Returns Public Data_ |
 
 <br/>
 
