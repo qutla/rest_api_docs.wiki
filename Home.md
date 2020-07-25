@@ -83,10 +83,10 @@ However, if authentication is provided, they will return additional data that is
 
 These endpoints always require authentication.
 
-* [Create New Order](Create-New Order.md) : `POST /api/1/private/account/{accountId}/orders/add`
-* [Cancel Existing Order](Cancel-Existing Order.md) : `POST /api/1/private/account/{accountId}/orders/{orderId}/cancel`
+* [Create New Order](Create-New-Order.md) : `POST /api/1/private/account/{accountId}/orders/add`
+* [Cancel Existing Order](Cancel-Existing-Order.md) : `POST /api/1/private/account/{accountId}/orders/{orderId}/cancel`
 * [Create Withdrawal](Create-Withdrawal.md) : `POST /api/1/private/account/{accountId}/balance/{currency}/requestCryptoWithdrawal`
-* [Transfer Between Accounts](Transfer-Between Accounts.md) : `POST /api/1/private/account/{accountId}/balance/{currency}/requestTransfer`
+* [Transfer Between Accounts](Transfer-Between-Accounts.md) : `POST /api/1/private/account/{accountId}/balance/{currency}/requestTransfer`
 `
 
 ## Authentication
