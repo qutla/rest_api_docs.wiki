@@ -17,7 +17,7 @@
 > Open Endpoints<br/>
 >
 > [Get User](Get-User)<br/>
-> [Get Accounts](Get-Accounts)<br/>
+> [List Accounts](List-Accounts)<br/>
 > [Get Inventory](Get-Inventory)<br/>
 > [Get Orderbook](Get-Orderbook)<br/>
 > [Get Asks](Get-Asks)<br/>
