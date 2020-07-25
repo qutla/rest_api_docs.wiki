@@ -5,19 +5,19 @@
     <b>Eliminating Information Asymmetry in Markets</b>
 </p>
 
->[API Overview](/qutla/rest_api_docs/wiki)<br/>
+> [API Overview](/qutla/rest_api_docs/wiki)<br/>
 >
->[Definitions](/qutla/rest_api_docs/wiki#definitions)<br/>
->[Relationship Diagram](/qutla/rest_api_docs/wiki#relationship-diagram)<br/>
->[Authentication](/qutla/rest_api_docs/wiki#authentication)<br/>
->[Error Responses](/qutla/rest_api_docs/wiki#error-responses)<br/>
+> [Definitions](/qutla/rest_api_docs/wiki#definitions)<br/>
+> [Relationship Diagram](/qutla/rest_api_docs/wiki#relationship-diagram)<br/>
+> [Authentication](/qutla/rest_api_docs/wiki#authentication)<br/>
+> [Error Responses](/qutla/rest_api_docs/wiki#error-responses)<br/>
 
 > [Hawk Auth Protocol](Hawk-Authentication-Protocol)
 
 > Open Endpoints<br/>
 >
 > [Get User](Get-User)<br/>
-> [List Accounts](List-Accounts)<br/>
+> [Get Accounts](Get-Accounts)<br/>
 > [Get Inventory](Get-Inventory)<br/>
 > [Get Orderbook](Get-Orderbook)<br/>
 > [Get Asks](Get-Asks)<br/>
@@ -31,24 +31,24 @@
 > (Authentication Optional)<br/>
 >
 > [Get Account](Get-Account)<br/>
-> [List Orders](file.md)<br/>
-> [Get Order](file.md)<br/>
-> [List Trades](file.md)<br/>
-> [Get Trade](file.md)<br/>
-> [List Balances](file.md)<br/>
-> [Get Balance](file.md)<br/>
-> [List Deposits](file.md)<br/>
-> [Get Deposit](file.md)<br/>
-> [List Withdrawals](file.md)<br/>
-> [Get Withdrawal](file.md)<br/>
-> [List Transfers](file.md)<br/>
-> [Get Transfer](file.md)<br/>
-> [List History](file.md)<br/>
+> [Get Order](Get-Order)<br/>
+> [Get Orders](Get-Orders)<br/>
+> [Get Trade](Get-Trade)<br/>
+> [Get Trades](Get-Trades)<br/>
+> [Get Balance](Get-Balance)<br/>
+> [Get Balances](Get-Balances)<br/>
+> [Get Transfer](Get-Transfer)<br/>
+> [Get Transfers](Get-Transfers)<br/>
+> [Get Withdrawal](Get-Withdrawal)<br/>
+> [Get Withdrawals](Get-Withdrawals)<br/>
+> [Get Deposit](Get-Deposit)<br/>
+> [Get Deposits](Get-Deposits)<br/>
+> [List History](List-History)<br/>
 
 > Private Endpoints<br/>
 > (Authentication Required)<br/>
 >
-> [Create New Order](file.md)<br/>
-> [Cancel Existing Order](file.md)<br/>
-> [Transfer Between Accounts](file.md)<br/>
-> [Create Withdrawal](file.md)<br/>
+> [Create New Order](Create-New-Order)<br/>
+> [Cancel Existing Order](Cancel-Existing-Order)<br/>
+> [Create Withdrawal](Create-Withdrawal)<br/>
+> [Transfer Between Accounts](Transfer-Between-Accounts)<br/>
