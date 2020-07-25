@@ -1,4 +1,5 @@
 This is the REST API documentation for Qutla. A new type of cryptocurrency exchange, it eliminates information asymmetry in markets by providing maximum market data to all participants. You can read more about it [here](https://medium.com/qutla), or go to [qutla.com](https://qutla.com).
+
 #### Definitions
 
 * **User Profile** / `userId`: This is a top-level object.
@@ -34,12 +35,12 @@ These are endpoints that provide public data.
 
 **User Data**
 
-* [Get User](file.md) : `GET /api/1/user/{userId}`
-* [List Accounts](file.md) : `GET /api/1/user/{userId}/accounts`
+* [Get User](Get-User) : `GET /api/1/user/{userId}`
+* [List Accounts](List-Accounts) : `GET /api/1/user/{userId}/accounts`
 
 **Market Data**
 
-* [Get Inventory](file.md) : `GET /api/1/inventory`
+* [Get Inventory](Get-Inventory) : `GET /api/1/inventory`
 * [Get Orderbook](file.md) : `GET /api/1/market/{marketName}/orderbook`
 * [Get Asks](file.md) : `GET /api/1/market/{marketName}/orderbook/asks`
 * [Get Bids](file.md) : `GET /api/1/market/{marketName}/orderbook/bids`
@@ -63,29 +64,30 @@ However, if authentication is provided, they will return additional data that is
 
 <br/>
 
-* [Get Account](file.md) : `GET /api/1/account/{accountId}`
-* [List Orders](file.md) : `GET /api/1/account/{accountId}/orders`
-* [Get Order](file.md) : `GET /api/1/order/{orderId}`
-* [List Trades](file.md) : `GET /api/1/order/{orderId}/trades`
-* [Get Trade](file.md) : `GET /api/1/order/{orderId}/trade/{tradeId}`
-* [List Balances](file.md) : `GET /api/1/account/{accountId}/balances`
-* [Get Balance](file.md) : `GET /api/1/account/{accountId}/balance/{currency}`
-* [List Deposits](file.md) : `GET /api/1/account/{accountId}/balance/{currency}/deposits`
-* [Get Deposit](file.md) : `GET /api/1/deposit/{depositId}`
-* [List Withdrawals](file.md) : `GET /api/1/account/{accountId}/balance/{currency}/withdrawals`
-* [Get Withdrawal](file.md) : `GET /api/1/withdrawal/{withdrawalId}`
-* [List Transfers](file.md) : `GET /api/1/account/{accountId}/balance/{currency}/transfers`
-* [Get Transfer](file.md) : `GET /api/1/account/{accountId}/transfer/{transferId}`
-* [List History](file.md) : `GET /api/1/account/{accountId}/balance/{currency}/history`
+* [Get Account](Get-Account) : `GET /api/1/account/{accountId}`
+* [Get Order](Get-Order) : `GET /api/1/order/{orderId}`
+* [Get Orders](Get-Orders) : `GET /api/1/account/{accountId}/orders`
+* [Get Trade](Get-Trade) : `GET /api/1/order/{orderId}/trade/{tradeId}`
+* [Get Trades](Get-Trades) : `GET /api/1/order/{orderId}/trades`
+* [Get Balance](Get-Balance) : `GET /api/1/account/{accountId}/balance/{currency}`
+* [Get Balances](Get-Balances) : `GET /api/1/account/{accountId}/balances`
+* [Get Transfer](Get-Transfer) : `GET /api/1/account/{accountId}/transfer/{transferId}`
+* [Get Transfers](Get-Transfers) : `GET /api/1/account/{accountId}/balance/{currency}/transfers`
+* [Get Withdrawal](Get-Withdrawal) : `GET /api/1/withdrawal/{withdrawalId}`
+* [Get Withdrawals](Get-Withdrawals) : `GET /api/1/account/{accountId}/balance/{currency}/withdrawals`
+* [Get Deposit](Get-Deposit) : `GET /api/1/deposit/{depositId}`
+* [Get Deposits](Get-Deposits) : `GET /api/1/account/{accountId}/balance/{currency}/deposits`
+* [List History](List-History) : `GET /api/1/account/{accountId}/balance/{currency}/history`
 
 ## Private Endpoints where Authentication is Required
 
 These endpoints always require authentication.
 
-* [Create New Order](file.md) : `POST /api/1/private/account/{accountId}/orders/add`
-* [Cancel Existing Order](file.md) : `POST /api/1/private/account/{accountId}/orders/{orderId}/cancel`
-* [Transfer Between Accounts](file.md) : `POST /api/1/private/account/{accountId}/balance/{currency}/requestTransfer`
-* [Create Withdrawal](file.md) : `POST /api/1/private/account/{accountId}/balance/{currency}/requestCryptoWithdrawal`
+* [Create New Order](Create-New-Order) : `POST /api/1/private/account/{accountId}/orders/add`
+* [Cancel Existing Order](Cancel-Existing-Order) : `POST /api/1/private/account/{accountId}/orders/{orderId}/cancel`
+* [Create Withdrawal](Create-Withdrawal) : `POST /api/1/private/account/{accountId}/balance/{currency}/requestCryptoWithdrawal`
+* [Transfer Between Accounts](Transfer-Between-Accounts) : `POST /api/1/private/account/{accountId}/balance/{currency}/requestTransfer`
+`
 
 ## Authentication
 

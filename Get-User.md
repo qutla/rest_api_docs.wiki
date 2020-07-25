@@ -1,15 +1,19 @@
-Get user details.
+this
 
-**Method**: `GET`
+**Method**: GET
 
-**URL**: `/api/1/user/{userId}`
+**Path**: /api/1/user/{userId}
 
-**Authentication required**: No
+
+
+
 
 **GET (URL) Parameters:**
+* `userId` _Required_
 
-* **Required:** 
-    * `userId` _integer_
+
+
+
 
 ### Successful Response
 

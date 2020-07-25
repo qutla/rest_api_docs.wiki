@@ -1,15 +1,23 @@
-Get the accounts belonging to a user.
+this
 
-**URL**: `/api/1/user/{userId}/accounts`
+**Method**: GET
 
-**Method**: `GET`
+**Path**: /api/1/user/{userId}/accounts
 
-**Authentication required**: No
+
+
+
 
 **GET (URL) Parameters:**
+* `userId` _Required_
 
-* **Required:** 
-    * `userId` _integer_
+**Query (URL) Parameters:**
+
+* `offset`
+
+* `limit`
+
+
 
 ### Successful Response
 
@@ -27,18 +35,7 @@ Get the accounts belonging to a user.
         "accountsCount": ...,
         "avatar_url": ... | null,
         "banner_url": ... | null,
-    },
-     "accounts": [
-        {
-            "id": ...,
-            "userId": ...,
-            "publicName": ...,
-            "createdAt": ...,
-            "balancesCount": ...,
-            "ordersCount": ...
-        },
-        ...
-    ]
+    }
 }
 ```
 
