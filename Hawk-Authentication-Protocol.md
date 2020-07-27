@@ -1,3 +1,17 @@
+### Quick overview
+
+Add the following header to each request:
+
+**Authorization: Hawk id="**`key_id`**", ts="**`timestamp`**", nonce="**`nounce`**", hash="**`hash`**", mac="**`mac`**"**
+
+Where:
+
+`hash` = _SHA256_HASH_( hawk.1.payload\n + `contentMimeType`\n + `JSONBody`\n )
+
+`mac` = _SHA256_HMAC_( hawk.1.header\n + `timestamp`\n + `nounce`\n + `method`\n + `path`\n + qutla.com\n + 443\n + `hash`\n\n , `key_secret` )
+
+### Detailed Guide
+
 The living spec is [here](https://hapi.dev/module/hawk/api/?v=8.0.0#where-is-the-protocol-specification). You can also use clients that are already implemented [here](#implemented-hawk-authentication-clients). Hawk provides the following:
 
 - `mac` A way to sign the request header.
