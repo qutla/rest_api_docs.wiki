@@ -43,7 +43,7 @@ There can be extra headers (Cookie, Cache-Control, etc). They are allowed, but n
 - `request_method`: The HTTP method, GET or POST.
 - `request_path`: The complete path after the domain (including the query if present).
 - `request_domain`: The domain, it will be "qutla.com".
-- `request_port`: The port, 80 for HTTP, or 443 for HTTPS (recommended).
+- `request_port`: The port, Qutla only accepts HTTPS, so it will be 443.
 - `hash`: The hash of the body, only included if there is a payload, else it will be empty "".
 - `ext`: Not used by Qutla, it will be empty "".
 
