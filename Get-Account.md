@@ -6,7 +6,7 @@ Returns details of an account
 
 
 
-
+**Authentication required**: [Optional](https://github.com/qutla/rest_api_docs/wiki#open-endpoints-where-authentication-is-optional)
 
 **GET (URL) Parameters:**
 * `accountId` _Required_

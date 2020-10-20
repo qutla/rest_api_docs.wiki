@@ -6,7 +6,7 @@ Withdraws funds from the exchange account
 
 **Authentication required**: [Yes](https://github.com/qutla/rest_api_docs/wiki#authentication)
 
-**Authentication required**: [Optional](https://github.com/qutla/rest_api_docs/wiki#open-endpoints-where-authentication-is-optional)
+
 
 **GET (URL) Parameters:**
 * `accountId` _Required_

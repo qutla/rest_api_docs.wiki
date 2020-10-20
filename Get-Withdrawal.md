@@ -6,7 +6,7 @@ Returns the details of a withdrawal
 
 
 
-
+**Authentication required**: [Optional](https://github.com/qutla/rest_api_docs/wiki#open-endpoints-where-authentication-is-optional)
 
 **GET (URL) Parameters:**
 * `withdrawalId` _Required_

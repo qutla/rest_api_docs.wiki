@@ -6,7 +6,7 @@ Returns the details of a trade
 
 
 
-
+**Authentication required**: [Optional](https://github.com/qutla/rest_api_docs/wiki#open-endpoints-where-authentication-is-optional)
 
 **GET (URL) Parameters:**
 * `orderId` _Required_
