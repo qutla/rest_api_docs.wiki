@@ -12,8 +12,6 @@
 > [Authentication](/qutla/rest_api_docs/wiki#authentication)<br/>
 > [Error Responses](/qutla/rest_api_docs/wiki#error-responses)<br/>
 
-> [Hawk Auth Protocol](Hawk-Authentication-Protocol)
-
 > Open Endpoints<br/>
 >
 > [Get User](Get-User)<br/>

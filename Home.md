@@ -105,13 +105,25 @@ Authentication credentials consist of an `apiKey` and an `apiSecret`. Credential
 
 **WARNING** _Anyone with access to the credentials can preform authenticated requests on the account. In addition, granting a "WITHDRAWAL" permission will allow the credentials to make withdrawals without going through an email confirmation or 2-factor verification - regardless if they're enabled or not._
 
-The requests are signed with the [Hawk Authentication Protocol](HAWK-Authentication-Protocol), it signs both the header & payload. It should be included in the header like the following example:
+**Signing Requests**
 
-```
-GET /api/1/user/33/accounts HTTP/1.1
-Host: qutla.com:443
-Authorization: Hawk id="werxhqb98rpaxn39848xrunpaw3489ruxnpa98w4rxn", ts="1594864392", nonce="j4h3g2", mac="4S14i48K66Nai6mj5nfBuHrz3CwNy7cmfJk21Oq1y64="
-```
+To sign a request, the following parameters are needed:
+
+* `method` Uppercase HTTP method .
+* `path` Path starting from the first "/", not including "http://qutla.com".
+* `api_key` The API key generated above.
+* `timestamp` Unix Epoch timestamp in seconds.
+* `payload` The raw body, used only for "POST" requests. For "GET" requests, it will be an empty string "".
+
+Concatenate them into a string in the same order they are listed above, then run them through a sha256 HMAC function and sign them using `apiSecret`. It would look like this:
+
+`signature` = sha256_hmac(`apiSecret`, "`method`+`path`+`api_key`+`timestamp`+`payload`")
+
+Requests must be signed and contain the following headers:
+
+* `api_key` The API key
+* `api_signature` The generated signature for the request
+* `api_timestamp` The same timestamp used to sign the request
 
 ## Error Responses
 
