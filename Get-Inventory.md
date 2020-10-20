@@ -1,11 +1,11 @@
-this
+Returns a list of all currencies, markets, and candlestick intervals available in the exchange.
 
 **Method**: GET
 
 **Path**: /api/1/inventory
 
 
-**Authentication required**: not required[No]
+**Authentication required**: [No]
 
 
 
@@ -20,19 +20,7 @@ this
 
 **Response body:**
 
-```
-{
-    "user": {
-        "id": ...,
-        "displayName": ...,
-        "bio": ... | null,
-        "createdAt": ...,
-        "accountsCount": ...,
-        "avatar_url": ... | null,
-        "banner_url": ... | null,
-    }
-}
-```
+Response body will be a JSON string or empty
 
 ### Error Response
 

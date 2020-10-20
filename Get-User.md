@@ -1,4 +1,4 @@
-this
+Returns details of a user
 
 **Method**: GET
 
@@ -21,19 +21,7 @@ this
 
 **Response body:**
 
-```
-{
-    "user": {
-        "id": ...,
-        "displayName": ...,
-        "bio": ... | null,
-        "createdAt": ...,
-        "accountsCount": ...,
-        "avatar_url": ... | null,
-        "banner_url": ... | null,
-    }
-}
-```
+Response body will be a JSON string or empty
 
 ### Error Response
 

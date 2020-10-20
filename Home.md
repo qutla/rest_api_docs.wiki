@@ -113,16 +113,18 @@ To sign a request, the following parameters are needed:
 * `path` Path starting from the first "/", not including "http://qutla.com".
 * `api_key` The API key generated above.
 * `timestamp` Unix Epoch timestamp in seconds.
-* `payload` The raw body, used only for "POST" requests. For "GET" requests, it will be an empty string "".
+* `payload` The raw body (JSON as a string), used only for "POST" requests. For "GET" requests, it will be an empty string "".
 
 Concatenate them into a string in the same order they are listed above, then run them through a sha256 HMAC function and sign them using `apiSecret`. It would look like this:
 
-`signature` = sha256_hmac(`apiSecret`, "`method`+`path`+`api_key`+`timestamp`+`payload`")
+`signature` = sha256_hmac(`method + path + api_key + timestamp + payload`, `apiSecret`)
 
-Requests must be signed and contain the following headers:
+The encoding of `signature` should be in base64.
+
+Then make the request using the following headers:
 
 * `api_key` The API key
-* `api_signature` The generated signature for the request
+* `api_signature` The generated signature above
 * `api_timestamp` The same timestamp used to sign the request
 
 ## Error Responses
