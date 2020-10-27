@@ -109,7 +109,7 @@ Authentication credentials consist of an `apiKey` and an `apiSecret`. Credential
 
 To sign a request, the following parameters are needed:
 
-* `method` Uppercase HTTP method .
+* `method` Uppercase HTTP method.
 * `path` Path starting from the first "/", not including "http://qutla.com".
 * `api_key` The API key generated above.
 * `timestamp` Unix Epoch timestamp in seconds.
@@ -126,6 +126,44 @@ Then make the request using the following headers:
 * `api_key` The API key
 * `api_signature` The generated signature above
 * `api_timestamp` The same timestamp used to sign the request
+
+**Example 1**
+
+Given that:
+
+* `method`: POST
+* `path`: /api/1/private/account/8/balance/btc/requestCryptoWithdrawal
+* `api_key`: 1MwXXOIfbhetaGFg2VIwCD74erq88wzefbG4QzgEgl5T_b2keJXA1-3wQSw2g28W
+* `apiSecret`: ylgwBFRYGlsHsX_G
+* `timestamp`: 1603774136
+* `payload`: {"amount":"0.5","address":"1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa"}
+
+sha256_hmac(`method + path + api_key + timestamp + payload`, `apiSecret`) = DDqPIDlNZvxNdhbSqGnRGKwvUPQ6e3nM9SilwUaVKtI= (base64)
+
+Add the following headers to the request:
+
+* `api_key`: 1MwXXOIfbhetaGFg2VIwCD74erq88wzefbG4QzgEgl5T_b2keJXA1-3wQSw2g28W
+* `api_signature`: DDqPIDlNZvxNdhbSqGnRGKwvUPQ6e3nM9SilwUaVKtI=
+* `api_timestamp`: 1603774136
+
+**Example 2**
+
+Given that:
+
+* `method`: GET
+* `path`: /api/1/account/8/balances?offset=0&limit=10
+* `api_key`: 1MwXXOIfbhetaGFg2VIwCD74erq88wzefbG4QzgEgl5T_b2keJXA1-3wQSw2g28W
+* `apiSecret`: ylgwBFRYGlsHsX_G
+* `timestamp`: 1603776837
+* `payload`: 
+
+sha256_hmac(`method + path + api_key + timestamp + payload`, `apiSecret`) = Fjd4rB/cxvjR/eWbVb7JdNCKjEVFqF/F42xuScLg/cU= (base64)
+
+Add the following headers to the request:
+
+* `api_key`: 1MwXXOIfbhetaGFg2VIwCD74erq88wzefbG4QzgEgl5T_b2keJXA1-3wQSw2g28W
+* `api_signature`: DDqPIDlNZvxNdhbSqGnRGKwvUPQ6e3nM9SilwUaVKtI=
+* `api_timestamp`: 1603776837
 
 ## Error Responses
 
