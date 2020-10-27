@@ -138,7 +138,7 @@ Given that:
 * `timestamp`: 1603774136
 * `payload`: {"amount":"0.5","address":"1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa"}
 
-sha256_hmac(`method + path + api_key + timestamp + payload`, `apiSecret`) = DDqPIDlNZvxNdhbSqGnRGKwvUPQ6e3nM9SilwUaVKtI= (base64)
+sha256_hmac(`method + path + api_key + timestamp + payload`, `apiSecret`) = DDqPIDlNZvxNdhbSqGnRGKwvUPQ6e3nM9SilwUaVKtI=
 
 Add the following headers to the request:
 
@@ -157,7 +157,7 @@ Given that:
 * `timestamp`: 1603776837
 * `payload`: 
 
-sha256_hmac(`method + path + api_key + timestamp + payload`, `apiSecret`) = Fjd4rB/cxvjR/eWbVb7JdNCKjEVFqF/F42xuScLg/cU= (base64)
+sha256_hmac(`method + path + api_key + timestamp + payload`, `apiSecret`) = Fjd4rB/cxvjR/eWbVb7JdNCKjEVFqF/F42xuScLg/cU=
 
 Add the following headers to the request:
 
