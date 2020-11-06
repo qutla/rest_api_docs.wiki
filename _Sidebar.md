@@ -20,6 +20,13 @@
 > [Get Orderbook](Get-Orderbook)<br/>
 > [Get Asks](Get-Asks)<br/>
 > [Get Bids](Get-Bids)<br/>
+> [Get Market Trades](Get-Market-Trades)<br/>
+> [Get Glosses](Get-Glosses)<br/>
+> [Get Candlestick Data](Get-Candlestick-Data)<br/>
+> [Get Depth Data](Get-Depth-Data)<br/>
+> [Get Orderbook](Get-Orderbook)<br/>
+> [Get Asks](Get-Asks)<br/>
+> [Get Bids](Get-Bids)<br/>
 > [Get Trades](Get-Trades)<br/>
 > [Get Glosses](Get-Glosses)<br/>
 > [Get Candlestick Data](Get-Candlestick-Data)<br/>

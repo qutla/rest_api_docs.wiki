@@ -41,13 +41,13 @@ These are endpoints that provide public data.
 **Market Data**
 
 * [Get Inventory](Get-Inventory) : `GET /api/1/inventory`
-* [Get Orderbook](file.md) : `GET /api/1/market/{marketName}/orderbook`
-* [Get Asks](file.md) : `GET /api/1/market/{marketName}/orderbook/asks`
-* [Get Bids](file.md) : `GET /api/1/market/{marketName}/orderbook/bids`
-* [Get Trades](file.md) : `GET /api/1/market/{marketName}/trades`
-* [Get Glosses](file.md) : `GET /api/1/market/{marketName}/glosses`
-* [Get Candlestick Data](file.md) : `GET /api/1/market/{marketName}/candlesticks/{interval}`
-* [Get Depth Data](file.md) : `GET /api/1/market/{marketName}/pricelevels/{step}`
+* [Get Orderbook](Get-Orderbook) : `GET /api/1/market/{marketName}/orderbook`
+* [Get Asks](Get-Asks) : `GET /api/1/market/{marketName}/orderbook/asks`
+* [Get Bids](Get-Bids) : `GET /api/1/market/{marketName}/orderbook/bids`
+* [Get Trades](Get-Market-Trades) : `GET /api/1/market/{marketName}/trades`
+* [Get Glosses](Get-Glosses) : `GET /api/1/market/{marketName}/glosses`
+* [Get Candlestick Data](Get-Candlestick-Data) : `GET /api/1/market/{marketName}/candlesticks/{interval}`
+* [Get Depth Data](Get-Depth-Data) : `GET /api/1/market/{marketName}/pricelevels/{step}`
 
 ## Open Endpoints where Authentication is Optional
 
