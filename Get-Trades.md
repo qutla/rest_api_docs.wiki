@@ -1,21 +1,16 @@
-Returns a list of trades
+Returns the latest glosses
 
 **Method**: GET
 
-**Path**: /api/1/order/{orderId}/trades
+**Path**: /api/1/market/{marketName}/glosses
+
+
+**Authentication required**: [No]
 
 
 
-**Authentication required**: [Optional](https://github.com/qutla/rest_api_docs/wiki#open-endpoints-where-authentication-is-optional)
 
-**GET (URL) Parameters:**
-* `orderId` _Required_
 
-**Query (URL) Parameters:**
-
-* `offset`
-
-* `limit`
 
 
 
